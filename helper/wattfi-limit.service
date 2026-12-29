@@ -1,0 +1,9 @@
+[Unit]
+Description=Restore the battery charge limit set in WattFi
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/wattfi-limit restore
+
+[Install]
+WantedBy=multi-user.target

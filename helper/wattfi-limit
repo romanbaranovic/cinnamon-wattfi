@@ -1,0 +1,45 @@
+#!/bin/sh
+# Sets the battery charge limit: wattfi-limit 50..100, or "restore" to apply the saved one after boot.
+set -eu
+SUPPLIES=/sys/class/power_supply
+SAVED=/etc/wattfi-limit
+
+valid() {
+  case "$1" in ''|*[!0-9]*|????*) return 1 ;; esac
+  [ "$1" -ge 50 ] && [ "$1" -le 100 ]
+}
+
+apply() {
+  found=1
+  for end in "$SUPPLIES"/*/charge_control_end_threshold; do
+    [ -e "$end" ] || continue
+    [ "$(cat "${end%/*}/type")" = Battery ] || continue
+    start=${end%/*}/charge_control_start_threshold
+    # The start threshold has to stay below the end threshold
+    if [ -w "$start" ] && [ "$(cat "$start")" -ge "$1" ]; then
+      echo $(($1 - 5)) > "$start"
+    fi
+    echo "$1" > "$end"
+    found=0
+  done
+  return $found
+}
+
+case "${1:-}" in
+  restore)
+    [ -r "$SAVED" ] || exit 0
+    limit=$(cat "$SAVED")
+    valid "$limit" || exit 1
+    tries=0
+    until apply "$limit"; do # the battery driver may still be loading
+      tries=$((tries + 1))
+      [ "$tries" -lt 10 ] || exit 1
+      sleep 1
+    done
+    ;;
+  *)
+    valid "${1:-}" || { echo "Usage: wattfi-limit 50..100 | restore" >&2; exit 2; }
+    apply "$1" || { echo "This computer does not support a charge limit." >&2; exit 1; }
+    echo "$1" > "$SAVED"
+    ;;
+esac

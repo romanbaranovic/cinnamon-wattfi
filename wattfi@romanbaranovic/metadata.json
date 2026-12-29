@@ -1,0 +1,8 @@
+{
+  "uuid": "wattfi@romanbaranovic",
+  "name": "WattFi",
+  "description": "Battery power and charge limit: watts from the charger, into the battery and used by the computer",
+  "icon": "battery",
+  "version": "1.0.0",
+  "max-instances": 1
+}

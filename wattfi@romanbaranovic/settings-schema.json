@@ -1,0 +1,40 @@
+{
+  "display": { "type": "header", "description": "Panel" },
+  "battery-value": {
+    "type": "combobox",
+    "default": "percent",
+    "description": "While on battery, show",
+    "options": { "Percentage": "percent", "Power used": "power", "Both": "both" }
+  },
+  "panel-value": {
+    "type": "combobox",
+    "default": "charger",
+    "description": "While plugged in, show",
+    "options": { "Power from the charger": "charger", "Power into the battery": "battery" },
+    "tooltip": "Many laptops do not report the charger's power. Power into the battery is shown instead."
+  },
+  "interval": {
+    "type": "spinbutton",
+    "default": 5,
+    "min": 2,
+    "max": 60,
+    "step": 1,
+    "units": "seconds",
+    "description": "Refresh every"
+  },
+  "limit-header": { "type": "header", "description": "Charge limit" },
+  "limit": {
+    "type": "spinbutton",
+    "default": 80,
+    "min": 50,
+    "max": 95,
+    "step": 1,
+    "units": "%",
+    "description": "Stop charging at"
+  },
+  "save": {
+    "type": "button",
+    "description": "Save",
+    "callback": "onSave"
+  }
+}

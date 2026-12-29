@@ -1,0 +1,189 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the wattfi@romanbaranovic package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: wattfi@romanbaranovic\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-26 21:23+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: wattfi@romanbaranovic/applet.js:80
+#, javascript-format
+msgid "%d h %d min"
+msgstr "%d h %d min"
+
+#: wattfi@romanbaranovic/applet.js:127
+msgid "Set up the charge limit…"
+msgstr "Nastaviť limit nabíjania…"
+
+#: wattfi@romanbaranovic/applet.js:200
+msgid "charging"
+msgstr "nabíja sa"
+
+#: wattfi@romanbaranovic/applet.js:201
+msgid "on battery"
+msgstr "na batérii"
+
+#: wattfi@romanbaranovic/applet.js:202
+msgid "held at the limit"
+msgstr "drží sa na limite"
+
+#: wattfi@romanbaranovic/applet.js:203
+msgid "full"
+msgstr "nabité"
+
+#: wattfi@romanbaranovic/applet.js:204
+msgid "not charging"
+msgstr "nenabíja sa"
+
+#: wattfi@romanbaranovic/applet.js:227 wattfi@romanbaranovic/applet.js:229
+msgid "No battery found"
+msgstr "Batéria sa nenašla"
+
+#: wattfi@romanbaranovic/applet.js:235
+msgid "Time left"
+msgstr "Zostáva"
+
+#: wattfi@romanbaranovic/applet.js:236
+msgid "Time to %d %"
+msgstr "Do %d %"
+
+#: wattfi@romanbaranovic/applet.js:236
+msgid "Time to full"
+msgstr "Do nabitia"
+
+#: wattfi@romanbaranovic/applet.js:241
+msgid "Battery"
+msgstr "Batéria"
+
+#: wattfi@romanbaranovic/applet.js:242
+msgid "From the battery"
+msgstr "Z batérie"
+
+#: wattfi@romanbaranovic/applet.js:242
+msgid "Into the battery"
+msgstr "Do batérie"
+
+#: wattfi@romanbaranovic/applet.js:246
+#, javascript-format
+msgid "(max. %s)"
+msgstr "(najviac %s)"
+
+#: wattfi@romanbaranovic/applet.js:247
+msgid "From the charger"
+msgstr "Z nabíjačky"
+
+#: wattfi@romanbaranovic/applet.js:248
+msgid "Computer uses"
+msgstr "Počítač berie"
+
+#: wattfi@romanbaranovic/applet.js:250
+msgid "Temperature"
+msgstr "Teplota"
+
+#: wattfi@romanbaranovic/applet.js:254
+#, javascript-format
+msgid "%d cycles"
+msgstr "%d cyklov"
+
+#: wattfi@romanbaranovic/applet.js:255
+msgid "Capacity left"
+msgstr "Kapacita"
+
+#: wattfi@romanbaranovic/applet.js:263
+msgid "Stop charging at %d %"
+msgstr "Nabíjať len do %d %"
+
+#. metadata.json->name
+msgid "WattFi"
+msgstr "WattFi"
+
+#. metadata.json->description
+msgid "Battery power and charge limit: watts from the charger, into the battery and used by the computer"
+msgstr "Výkon batérie a limit nabíjania: koľko wattov ide z nabíjačky, do batérie a koľko berie počítač"
+
+#. settings-schema.json->display->description
+msgid "Panel"
+msgstr "Panel"
+
+#. settings-schema.json->panel-value->description
+msgid "While plugged in, show"
+msgstr "Na nabíjačke ukázať"
+
+#. settings-schema.json->panel-value->tooltip
+msgid "Many laptops do not report the charger's power. Power into the battery is shown instead."
+msgstr "Mnohé notebooky výkon nabíjačky nehlásia. Vtedy sa ukáže výkon do batérie."
+
+#. settings-schema.json->panel-value->options
+msgid "Power from the charger"
+msgstr "Výkon z nabíjačky"
+
+#. settings-schema.json->panel-value->options
+msgid "Power into the battery"
+msgstr "Výkon do batérie"
+
+#. settings-schema.json->interval->description
+msgid "Refresh every"
+msgstr "Obnoviť každých"
+
+#. settings-schema.json->interval->units
+msgid "seconds"
+msgstr "sekúnd"
+
+#. settings-schema.json->limit-header->description
+msgid "Charge limit"
+msgstr "Limit nabíjania"
+
+#. settings-schema.json->limit->description
+msgid "Stop charging at"
+msgstr "Zastaviť nabíjanie na"
+
+
+#. applet.js
+msgid "WattFi settings saved"
+msgstr "Nastavenia WattFi sú uložené"
+
+#. applet.js
+msgid "The charge limit is switched off."
+msgstr "Limit nabíjania je vypnutý."
+
+#. applet.js
+msgid "The charge limit was not changed"
+msgstr "Limit nabíjania sa nezmenil"
+
+#. applet.js
+msgid "Charging stops at %d %."
+msgstr "Nabíjanie sa zastaví pri %d %."
+
+#. applet.js
+msgid "The helper reported an error."
+msgstr "Pomocník ohlásil chybu."
+
+#. settings-schema.json->save->description
+msgid "Save"
+msgstr "Uložiť"
+
+#. settings-schema.json->battery-value
+msgid "While on battery, show"
+msgstr "Na batérii ukázať"
+
+#. settings-schema.json->battery-value
+msgid "Percentage"
+msgstr "Percentá"
+
+#. settings-schema.json->battery-value
+msgid "Power used"
+msgstr "Spotrebu"
+
+#. settings-schema.json->battery-value
+msgid "Both"
+msgstr "Oboje"
