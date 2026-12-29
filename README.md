@@ -67,4 +67,6 @@ sh tests/helper.test.sh
 
 Inspired by [BatFi](https://github.com/rurza/BatFi) for macOS. WattFi is a separate project and shares no code with it.
 
+If WattFi is good to your battery, you can [buy me a coffee](https://buymeacoffee.com/rombaran). ☕
+
 MIT license.
